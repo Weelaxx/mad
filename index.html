@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Мадина — Моя главная история</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,600&family=JetBrains+Mono:wght@400;600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-glow"></div>
+
+  <header class="hero">
+    <div class="badge tactile" data-haptic>✨ special edition • for Madina</div>
+    <h1 class="hero-title">
+      Мадина.<br />
+      <span>Та, ради которой всё.</span>
+    </h1>
+    <p class="hero-subtitle">
+      От прогулок в полосатом свитере и томиков Эриха Фромма до ночных посиделок и самого правильного ответа в консоли.
+    </p>
+
+    <div class="hero-card tilt-card" data-tilt>
+      <img src="photo3.jpg" alt="Мадина на прогулке" />
+      <div class="card-caption">
+        <span>01 / Вайб</span>
+        <strong>Искренность в каждом кадре</strong>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Интерактивный блок по мотивам скриншота getLove() -->
+    <section class="code-section reveal">
+      <div class="section-head">
+        <span class="tag">source_code.js</span>
+        <h2>Проверка системы</h2>
+      </div>
+
+      <div class="code-window tilt-card" data-tilt>
+        <div class="window-bar">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="filename">love.js</span>
+        </div>
+        <pre class="code-block"><code><span class="fn">getLove</span>();
+
+<span class="kw">function</span> <span class="fn">getLove</span>() {
+  <span class="kw">const</span> vopros = <span class="fn">prompt</span>(<span class="str">"Мадина красопетка?"</span>);
+  <span class="kw">if</span> (vopros === <span class="str">"Да"</span>) {
+    <span class="fn">meow1</span>();
+  } <span class="kw">else</span> {
+    <span class="fn">meow2</span>();
+  }
+}</code></pre>
+
+        <div class="interactive-controls">
+          <p class="prompt-label">Выбери ответ для консоли:</p>
+          <div class="btn-group">
+            <button class="btn btn-yes tactile" id="btnYes">Да 💖</button>
+            <button class="btn btn-no tactile" id="btnNo">Нет 🙃</button>
+          </div>
+          <div class="console-output" id="consoleOutput">
+            <span class="prompt-arrow">&gt;</span> Ожидание ответа...
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Тактильная галерея моментов -->
+    <section class="gallery-section reveal">
+      <div class="section-head">
+        <span class="tag">moments</span>
+        <h2>Её эстетика</h2>
+        <p class="hint">Нажимай и наклоняй карточки</p>
+      </div>
+
+      <div class="bento-grid">
+        <article class="photo-card tall tilt-card tactile" data-tilt data-lightbox="photo1.jpg" data-title="Уютный оверсайз и стиль">
+          <img src="photo1.jpg" alt="Мадина в зеркале" loading="lazy" />
+          <div class="photo-overlay">
+            <span class="chip">OOTD</span>
+            <h3>Безупречный вкус</h3>
+          </div>
+        </article>
+
+        <article class="photo-card tilt-card tactile" data-tilt data-lightbox="photo5.jpg" data-title="Эрих Фромм, очки и глубокий взгляд">
+          <img src="photo5.jpg" alt="Мадина с книгой Эриха Фромма" loading="lazy" />
+          <div class="photo-overlay">
+            <span class="chip">Искусство любить</span>
+            <h3>Ум и глубина</h3>
+          </div>
+        </article>
+
+        <article class="photo-card tilt-card tactile" data-tilt data-lightbox="photo2.jpg" data-title="Заряд энергии 24/7">
+          <img src="photo2.jpg" alt="Мадина с Monster Energy" loading="lazy" />
+          <div class="photo-overlay">
+            <span class="chip">Energy</span>
+            <h3>Драйв и характер</h3>
+          </div>
+        </article>
+
+        <article class="photo-card wide tilt-card tactile" data-tilt data-lightbox="photo4.jpg" data-title="Самая тёплая улыбка и лёгкость">
+          <img src="photo4.jpg" alt="Мадина в кафе" loading="lazy" />
+          <div class="photo-overlay">
+            <span class="chip">Mood</span>
+            <h3>Лёгкость, с которой хорошо всегда</h3>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Интерактивный счётчик причин -->
+    <section class="love-counter reveal">
+      <div class="counter-box">
+        <span class="tag">нажми на сердце</span>
+        <button class="heart-btn tactile" id="heartBtn" aria-label="Отправить любовь">
+          <svg viewBox="0 0 24 24" width="44" height="44" fill="currentColor">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+          </svg>
+        </button>
+        <p class="reason-text" id="reasonText">Нажми, чтобы узнать, за что я тебя обожаю</p>
+        <div class="love-stats">Уровень восхищения: <strong id="loveCount">100%</strong></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Лайтбокс для просмотра фото на весь экран -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close tactile" id="lightboxClose">✕</button>
+    <img id="lightboxImg" src="" alt="" />
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <footer class="footer">
+    Сделано с любовью специально для Мадины • 2026
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
